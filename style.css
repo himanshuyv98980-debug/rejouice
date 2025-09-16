@@ -1,0 +1,294 @@
+
+@font-face {
+    font-family: himanshu;
+    src: url(SuisseIntl-Light.ttf);
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: himanshu;
+    color: white;
+}
+body, html{
+    height: 100%;
+    width: 100%;
+}
+.page1{
+    height: 220vh;
+    width: 100%;
+    background-color: #000;
+}
+.nav{
+    height: 120px;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3vw 3vw;
+}
+.nav-part2 a{
+    margin-right: 3vw;
+    color: white;
+}
+.nav h4{
+    font-size: 1.3vw;
+    color: white;
+}
+.page1 h1{
+    font-size: 28vw;
+    color: white;
+}
+.content video{
+    height: 100%;
+    width: 100%;
+}
+.page2{
+    height: 120vh;
+    width: 100%;
+    background-color: #000;
+}
+.content1 h1{
+    color: white;
+    text-align: center;  
+    font-size: 4vw;
+    padding: 1vw 7vw;
+    
+}
+.content1 .border{
+    border-bottom: 1px solid #ffffff63;
+    margin-left: 3vw;
+    margin-right: 3vw;
+}
+.content2{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0vw 3vw;
+}
+.content2 .elem1{
+    height: 250px;
+    width: 40%;
+    
+}
+.content2 .elem2{
+    width: 40%;
+}
+.content2 .elem1 h2{
+    font-size: 1.3vw;
+    font-weight: 100;
+}
+.content2 .elem2 h2{
+    font-size: 2.1vw;
+    margin-top: 3vw;
+}
+.page3{
+    height: 250vh;
+    width: 100%;
+    background-color: #000;
+}
+.content3 img{
+    height: 50%;
+    width: 100%;
+    padding: 0vw 2vw;
+}
+.content4{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4vw;
+}
+.content4 .elem1{
+    height: 650px;
+    width: 600px;
+    /* background-color: red; */
+}
+
+.content4 .elem2{
+    height: 650px;
+    width: 600px;
+    /* background-color: red; */
+}
+.content4 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.page4{
+    height: 300vh;
+    width: 100%;
+}
+.content5{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vw 4vw;
+}
+.content5 .elem{
+    height: 500px;
+    width: 400px;
+    background-color: red;
+}
+.content5 img{
+    height: 500px;
+    width: 400px;
+    object-fit: cover;
+}
+.content6 h1{
+    color: #000;
+    font-size: 6vw;
+    margin-left: 3vw;
+    margin-top: 4vw;
+}
+.content7{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 4vw;
+    padding: 0 3vw;
+}
+.content7 .elem1 h2{
+    width: 500px;
+    color: #000;
+    
+}
+.content7 .elem2 p{
+    color: #000;
+    font-size: 1.5vw;
+    width: 70%;
+}
+
+.content8{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 4vw;
+    padding: 0 3vw;
+}
+.content8 .elem1 h2{
+    width: 500px;
+    color: #000;
+    
+}
+.content8 .elem2 p{
+    color: #000;
+    font-size: 1.5vw;
+    width: 70%;
+}
+.content9 video{
+    height: 100%;
+    width: 100%;
+    padding: 6vw 8vw;
+}
+.page5{
+    height: 100vh;
+    width: 100%;
+    background-color: #000;
+}
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3vw 5vw;
+}
+.page5 h1{
+    font-size: 26vw;
+    padding: 0vw 3vw;
+}
+@media (max-width:600px) {
+    .page1{
+        height: 100%;
+        width: 100%;
+    }
+    .nav h4{
+        font-size: 4vw;
+    }
+    .nav-part2{
+        display: none;
+    }
+    .content{
+        height: 100%;
+        width: 100%;
+    }
+    .content video{
+        height: 100%;
+        width: 100%;
+    }
+    .page2{
+        height: 100%;
+        width: 100%;
+    }
+    .content1 h1{
+        height: 300px;
+        font-size: 6vw;
+    }
+    .content2 .elem2 h2{
+        font-size: 3vw;
+    }
+    .content2 .elem1 h2{
+        font-size: 4vw;
+    }
+    .page3{
+        height: 100%;
+        width: 100%;
+    }
+    .content3 img{
+        height: 100%;
+        width: 100%;
+    }
+    .content4{
+        gap: 2vw;
+    }
+    .content4 .elem1{
+        height: 400px;
+    }
+    .content4 .elem2{
+        height: 400px;
+    }
+    .content5{
+        height:78%;
+        flex-direction: column;
+        overflow: hidden;
+        /* gap: 2vw; */
+    }
+    .content5 .elem img{
+        height: 500px;
+        width: 400px;
+        object-fit: cover;
+        gap: 2vw;
+    }
+    .content6 h1{
+        font-size: 6vw;
+    }
+    .content7 .elem1 h2{
+        width: 500px;
+        font-size: 5vw;
+    }
+    .content7 .elem2 p{
+        display: none;
+    }
+    
+    .content8 .elem1 h2{
+        width: 500px;
+        font-size: 5vw;
+    }
+    .content8 .elem2 p{
+        display: none;
+    }
+    
+    .content9 video{
+        height: 100%;
+        width: 100%;
+        padding: 8vw 8vw;
+    }
+    .page5{
+        height: 60vh;
+    }
+}
